@@ -19,9 +19,9 @@ public class ProductionSeeder implements CommandLineRunner {
     public void run(String... args) throws Exception {
 
         adminSeeder.createSuperAdmin("Ahmed", "Jdidi", "ajedidi@technoshark.org", "ajedidi");
-        adminSeeder.createSuperAdmin("Aziz", "Hlel", "m.aziz.hlel@gmail.com", "XxXx9900");
+        adminSeeder.createSuperAdmin("Aziz", "Hlel", "m.aziz.hlel@gmail.com", "12345678");
         adminSeeder.createSuperAdmin("Abdalmuttaleb", "    ", "abdalmuttaleb@technoshark.org", "12345678");
-        adminSeeder.createSuperAdmin("Aziz", "Hlel", "tigana137@gmail.com", "XxXx9900");
+        adminSeeder.createSuperAdmin("Aziz", "Hlel", "tigana137@gmail.com", "12345678");
 
     }
 
