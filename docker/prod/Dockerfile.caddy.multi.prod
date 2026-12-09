@@ -12,6 +12,7 @@ ARG VITE_NODE_ENV
 ARG VITE_API_URL
 
 COPY ./$ADMIN_PATH/package.json ./
+COPY ./$ADMIN_PATH/pnpm-lock.yaml ./
 
 RUN pnpm install
 
