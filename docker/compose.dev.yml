@@ -16,7 +16,7 @@ services:
       - ${PROJECT_ROOT}/.env
 
     ports:
-      - '8080:8080'
+      - '1500:8080'
       - '5005:5005' # Debug port
     volumes:
       # Volume mount for hot reload - critical for development
@@ -67,7 +67,7 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
 
     ports:
-      - '5432:5432'
+      - '1499:5432'
     env_file:
       - ${PROJECT_ROOT}/config/.env.dev
       - ${PROJECT_ROOT}/.env.local
