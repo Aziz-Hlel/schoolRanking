@@ -16,7 +16,7 @@ services:
       - ${PROJECT_ROOT}/.env
 
     ports:
-      - '1500:8080'
+      - ${SERVER_PORT}:${SERVER_PORT}
       - '5005:5005' # Debug port
     volumes:
       # Volume mount for hot reload - critical for development

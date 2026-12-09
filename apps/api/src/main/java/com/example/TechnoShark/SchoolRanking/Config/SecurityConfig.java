@@ -37,7 +37,7 @@ public class SecurityConfig {
 
         // Best practice: be explicit and strict
         config.setAllowedOrigins(
-                List.of("http://localhost:4001", "https://localhost", "https://sema-sim.com"));
+                List.of("http://localhost:1501", "https://localhost", "https://sema-sim.com"));
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
         config.setAllowedHeaders(List.of("Authorization", "Content-Type"));
         config.setAllowCredentials(true); // if using cookies or credentials
